@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《史人》 HH — Museum-Grade Historical Life Simulation</title>
+  <meta name="description" content="《史人》 (HH) — A museum-grade historical life simulation with boutique replayable chapters, reference observation &amp; intervention, six tactile historical mini-games, and SQLite timeline branching.">
+  <meta property="og:title" content="《史人》 HH — Museum-Grade Historical Life Simulation">
+  <meta property="og:description" content="Walk through 15 curated historical chapters across Eurasia &amp; Africa. Observe documented history, intervene at any turning point, fork timelines, and curate your Museum Codex.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip_main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="《史人》 HH Home">
+        <span class="brand-seal" aria-hidden="true">史</span>
+        <span class="brand-text">
+          <strong data-i18n="brand_title">《史人》</strong>
+          <small data-i18n="brand_sub">HISTORICAL HUMAN · ATLAS</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#pillars" data-i18n="nav_pillars">Pillars</a>
+        <a href="#chapters" data-i18n="nav_chapters">15 Chapters</a>
+        <a href="#subplays" data-i18n="nav_subplays">6 Disciplines</a>
+        <a href="#ledger" data-i18n="nav_ledger">Branching</a>
+        <button type="button" class="nav-cta" id="openManualBtn" data-i18n="nav_manual">Gameplay Manual</button>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="zh-Hant" aria-pressed="true">繁體中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+        <button type="button" data-lang="de" aria-pressed="false">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-court.jpg" alt="" fetchpriority="high" width="1200" height="720">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">MUSEUM ATLAS · HISTORICAL LIFE SIMULATION</p>
+          <h1 data-i18n="hero_title">Step Inside Documented History — Without Overwriting It.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            A boutique, replayable historical life simulation spanning 15 curated chapters across Eurasia and Africa. Observe sourced historical timelines with scholarly dispute branches, intervene at any turning point, master six tactile period disciplines, and compare parallel lives in a transactional SQLite Life Ledger.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#chapters" data-i18n="hero_cta_explore">Explore 15 Chapters</a>
+            <button type="button" class="btn btn-secondary" id="heroManualBtn" data-i18n="hero_cta_manual">Read Quick Manual</button>
+          </div>
+
+          <ul class="hero-facts" aria-label="Highlights">
+            <li><strong>15</strong> <span data-i18n="fact_chapters">Curated Chapters</span></li>
+            <li><strong>25–40m</strong> <span data-i18n="fact_run">Boutique Replayable Runs</span></li>
+            <li><strong>6</strong> <span data-i18n="fact_subplays">Tactile Historical Disciplines</span></li>
+            <li><strong>5</strong> <span data-i18n="fact_langs">Languages (EN · 繁 · 日 · 韓 · DE)</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-plaque" aria-label="Curated Historical Depictions">
+          <div class="plaque-frame">
+            <div class="plaque-label" data-i18n="plaque_label">OPEN-ACCESS MUSEUM COLLAGE · HISTORICAL DEPICTIONS</div>
+            <div class="depiction-collage">
+              <figure class="sticker sticker-a">
+                <img src="assets/depiction-xuanzang.png" alt="Historical depiction of Xuanzang (not a likeness)" width="384" height="384">
+                <figcaption data-i18n="cap_xuanzang">Xuanzang · 629 CE</figcaption>
+              </figure>
+              <figure class="sticker sticker-b">
+                <img src="assets/depiction-ibnsina.png" alt="Historical depiction of Ibn Sina (not a likeness)" width="384" height="384">
+                <figcaption data-i18n="cap_ibnsina">Ibn Sina · 997 CE</figcaption>
+              </figure>
+              <figure class="sticker sticker-c">
+                <img src="assets/depiction-confucius.png" alt="Historical depiction of Confucius (not a likeness)" width="384" height="384">
+                <figcaption data-i18n="cap_confucius">Confucius · 500 BCE</figcaption>
+              </figure>
+              <figure class="sticker sticker-d">
+                <img src="assets/depiction-mansamusa.png" alt="Historical depiction of Mansa Musa (not a likeness)" width="384" height="384">
+                <figcaption data-i18n="cap_mansamusa">Mansa Musa · 1324 CE</figcaption>
+              </figure>
+            </div>
+            <p class="plaque-disclaimer" data-i18n="plaque_note">
+              Historical depictions from public-domain museum collections — not reconstructed likenesses. Zero AI-generated art.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pillars" class="section section-parchment">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="pillars_eyebrow">CORE PHILOSOPHY</p>
+          <h2 data-i18n="pillars_title">History as an Inspectable Atlas, Not a Trivia Quiz</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card reveal">
+            <span class="card-num">01</span>
+            <h3 data-i18n="p1_title">Boutique Replayable Chapters</h3>
+            <p data-i18n="p1_desc">
+              Each chapter plays in a dense 25–40 minute arc: 10 seasons (35 lived years) for ordinary citizens through boom, strain, crisis, and legacy, or 6 documented milestones for historical figures.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-num">02</span>
+            <h3 data-i18n="p2_title">Observe First, Intervene Anytime</h3>
+            <p data-i18n="p2_desc">
+              Walk through any historical figure's reference timeline with inspectable scholarly dispute branches (e.g., Xuanzang's 627 vs 629 CE departure), then click once to step into any scene without mutating canonical history.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-num">03</span>
+            <h3 data-i18n="p3_title">Computable World &amp; Companion Pulse</h3>
+            <p data-i18n="p3_desc">
+              Harvests, grain prices, trade vitality, and four named companions evolve deterministically from your choices. Befriend companions to Trust ≥ 70 to earn 0-Focus Ally Cards and famine shelter.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-num">04</span>
+            <h3 data-i18n="p4_title">Pure Native Engine · Desktop &amp; Handheld</h3>
+            <p data-i18n="p4_desc">
+              Built in Godot-independent C++20 + SQLite3 with GPU copperplate parchment shaders. Runs smoothly on modest 8 GB RAM hardware with full Mouse, Keyboard, and Gamepad support down to 7-inch handhelds.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="chapters" class="section section-teal">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow" data-i18n="chapters_eyebrow">3D GALLERY GLOBE · 15 PRESETS</p>
+            <h2 data-i18n="chapters_title">Four Ordinary Lives &amp; Eleven Historical Figures</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Chapter filter">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" data-i18n="tab_all">All (15)</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="ordinary" data-i18n="tab_ordinary">Ordinary Lives (4)</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="historical" data-i18n="tab_historical">Historical Figures (11)</button>
+          </div>
+        </div>
+
+        <div id="chapterGrid" class="chapter-grid"></div>
+      </div>
+    </section>
+
+    <section id="subplays" class="section section-parchment">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="sub_eyebrow">TACTILE HANDS-ON INTERACTIONS</p>
+          <h2 data-i18n="sub_title">Six Era-Authentic Disciplines Embedded in Life</h2>
+          <p class="section-sub" data-i18n="sub_lead">
+            Every discipline features custom interactive visual instruments — never endless walls of text — with anti-grind per-season variety caps and direct causal links back to your life stats.
+          </p>
+        </div>
+
+        <div class="subplay-grid">
+          <article class="subplay-card reveal">
+            <img src="assets/scene-ani.jpg" alt="Ancient Egyptian papyrus scroll artwork" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub1_tag">36-Card Catalog · 4 Personas</span>
+              <h3 data-i18n="sub1_title">Strategy Card Confrontations</h3>
+              <p data-i18n="sub1_desc">High-stakes dilemmas where Mastery, Standing, and Trusted Allies power your opening hand. Stack Evidence, Disrupt incoming intent personas, preserve causal story chains, and evolve a trimmable deck.</p>
+            </div>
+          </article>
+
+          <article class="subplay-card reveal">
+            <img src="assets/scene-fustat.jpg" alt="Ancient workshop artisans artwork" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub2_tag">15 Period Workshops · Kiln Gauge</span>
+              <h3 data-i18n="sub2_title">Workshop Craft &amp; Tempering</h3>
+              <p data-i18n="sub2_desc">Pair Steady, Bold, or Stabilize stances with live oscillating kiln-needle timing across 4 authentic stages — from Fatimid lusterware and Song woodblocks to Murano glass and Ming treasure shipyards.</p>
+            </div>
+          </article>
+
+          <article class="subplay-card reveal">
+            <img src="assets/scene-zhenghe.jpg" alt="Historical maritime map and vessels" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub3_tag">Rotatable Astrolabe &amp; Balance Scale</span>
+              <h3 data-i18n="sub3_title">Celestial Almanac &amp; Court Debate</h3>
+              <p data-i18n="sub3_desc">Align brass star sights for angular precision bonuses, or balance sharp principle against courtly decorum across 3 rounds — pure aggression breaks harmony and forfeits Mastery.</p>
+            </div>
+          </article>
+
+          <article class="subplay-card reveal">
+            <img src="assets/scene-venice.jpg" alt="Venetian harbor maritime scene" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub4_tag">3-Port Arbitrage · Dynamic Prices</span>
+              <h3 data-i18n="sub4_title">Regional Trade Voyages</h3>
+              <p data-i18n="sub4_desc">Load a 4-crate cargo hold across sea and caravan stops whose prices react to live WorldPulse harvests and crises. High merchant trust reveals exact next-port spreads.</p>
+            </div>
+          </article>
+
+          <article class="subplay-card reveal">
+            <img src="assets/scene-battuta.jpg" alt="Islamic manuscript painting" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub5_tag">Shatranj · Chaturanga · 8 Mansubat</span>
+              <h3 data-i18n="sub5_title">Period Chess &amp; Ancient Puzzles</h3>
+              <p data-i18n="sub5_desc">Strictly gated against anachronistic eras. Play authentic 11th–14th c. rules with Alfil leaps and Ferz steps against 4 AI tiers, complete with undo taunts and 8 verified Mansubat puzzles.</p>
+            </div>
+          </article>
+
+          <article class="subplay-card reveal">
+            <img src="assets/scene-hildegard.jpg" alt="Medieval illuminated manuscript" loading="lazy" width="640" height="360">
+            <div class="subplay-body">
+              <span class="badge" data-i18n="sub6_tag">37+ Primary-Source Cases</span>
+              <h3 data-i18n="sub6_title">Historical Source Inquiry</h3>
+              <p data-i18n="sub6_desc">Examine authentic primary documents, weigh provenance and historical uncertainty, correct widespread misconceptions, and advance your scholarly Mastery and Museum Codex.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ledger" class="section section-teal">
+      <div class="container ledger-split">
+        <div class="ledger-copy">
+          <p class="eyebrow" data-i18n="ledger_eyebrow">SQLITE3 TIMELINE FORKING &amp; MUSEUM CODEX</p>
+          <h2 data-i18n="ledger_title">Fork Any Turning Point. Compare Parallel Lives Side-by-Side.</h2>
+          <p data-i18n="ledger_p1">
+            Every run is stored in a transactional per-life SQLite3 database (`life.db`). Rewind to any past turn on a new branch — restoring your exact household supplies, companions, deck, and seasonal AP — then inspect both histories side-by-side in Parallel Branch Diff.
+          </p>
+          <p data-i18n="ledger_p2">
+            Across runs, your permanent Museum Codex curates every unlocked ending, solved Mansubat puzzle, collected strategy card, visited landmark, and verified primary source.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="openCreditsBtn" data-i18n="btn_credits">Museum Open-Access Credits</button>
+          </div>
+        </div>
+
+        <div class="ledger-diagram reveal" aria-label="Dual-Track Ledger Structure">
+          <div class="track track-ref">
+            <div class="track-head" data-i18n="track_ref_head">L0–L2 · Immutable Historical Reference</div>
+            <ul>
+              <li data-i18n="track_ref_1">Primary-source claims, citations &amp; uncertainty bounds</li>
+              <li data-i18n="track_ref_2">Scholarly Dispute Variants (e.g., 627 vs 629 CE)</li>
+              <li data-i18n="track_ref_3">Never altered by player actions</li>
+            </ul>
+          </div>
+          <div class="track-connector" aria-hidden="true">⇄</div>
+          <div class="track track-sim">
+            <div class="track-head" data-i18n="track_sim_head">L3 · Transactional SQLite3 Life Ledger</div>
+            <ul>
+              <li data-i18n="track_sim_1">Mainline + unlimited 1-click Player Divergence forks</li>
+              <li data-i18n="track_sim_2">Deterministic fold of stats, WorldPulse, companions &amp; deck</li>
+              <li data-i18n="track_sim_3">5 Emergent Endings + Persistent Museum Codex</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-i18n="brand_title">《史人》</strong> · <span data-i18n="footer_tag">Historical Life Simulation · Pure Native C++20 &amp; Godot 4</span>
+        <p class="footer-note" data-i18n="footer_note">
+          Public promotional showcase only (no game source code). All artwork previews derive from verified Open Access public-domain collections (CC0-1.0 / PDM-1.0 / PD-Art).
+        </p>
+      </div>
+      <div class="footer-meta">
+        <span>macOS · Linux · Windows</span>
+        <span>EN · 繁體中文 · 日本語 · 한국어 · Deutsch</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog with closedby="any" + Safari fallback in app.js -->
+  <dialog id="detailDialog" class="museum-dialog" closedby="any" aria-labelledby="dialogTitle">
+    <form method="dialog" class="dialog-shell">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" id="dialogEyebrow"></p>
+          <h2 id="dialogTitle"></h2>
+        </div>
+        <button type="submit" class="dialog-close" aria-label="Close">✕</button>
+      </div>
+      <div id="dialogBody" class="dialog-body"></div>
+      <div class="dialog-foot">
+        <button type="submit" class="btn btn-primary" data-i18n="btn_close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
