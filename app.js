@@ -54,10 +54,10 @@
       sub4_tag: "11 條商旅航路 · 動態行情",
       sub4_title: "跨城行商與海貿商隊",
       sub4_desc: "在 4 格貨艙中運籌三站特產，物價隨當季收成與商路景氣即時連動；深交商伴可提前透底下一站精確價差。",
-      sub5_tag: "波斯古棋 · 恰圖蘭卡 · 20 局古譜殘局",
+      sub5_tag: "波斯古棋 · 恰圖蘭卡 · 32 局古譜殘局",
       sub5_title: "時代古棋與古譜殘局",
       sub5_desc: "嚴格依歷史傳播年代啟用（絕不穿越）。依真實古規（古象跳兩格、謀士斜行一格）與四階 AI 對弈，附趣味悔棋吐槽與 8 道驗證古譜殘局。",
-      sub6_tag: "67 宗一手史料考辨案例",
+      sub6_tag: "82 宗一手史料考辨案例",
       sub6_title: "典籍考辨與出處比勘",
       sub6_desc: "對照原始文獻與史料不確定性，釐清常見歷史誤解，實質提升學識、技藝與博物館圖鑑收藏。",
       ledger_eyebrow: "SQLITE3 時線分叉與跨局圖鑑",
@@ -134,10 +134,10 @@
       sub4_tag: "11 Trade Routes · Dynamic Prices",
       sub4_title: "Regional Trade Voyages",
       sub4_desc: "Manage a 4-crate cargo hold across sea and caravan stops reacting live to WorldPulse harvests and crises. High merchant trust unlocks exact next-port spreads.",
-      sub5_tag: "Shatranj · Chaturanga · 20 Mansubat",
+      sub5_tag: "Shatranj · Chaturanga · 32 Mansubat",
       sub5_title: "Period Chess & Ancient Puzzles",
       sub5_desc: "Strictly gated against anachronistic eras. Play authentic medieval rules (Alfil leaps, Ferz steps) against 4 AI tiers with undo taunts and 8 verified Mansubat puzzles.",
-      sub6_tag: "67 Primary-Source Cases",
+      sub6_tag: "82 Primary-Source Cases",
       sub6_title: "Historical Source Inquiry",
       sub6_desc: "Examine primary documents, weigh provenance and historical uncertainty, correct misconceptions, and grow your scholarly Mastery and Museum Codex.",
       ledger_eyebrow: "SQLITE3 TIMELINE FORKING & MUSEUM CODEX",
@@ -214,10 +214,10 @@
       sub4_tag: "11航路・3港裁定取引",
       sub4_title: "地域交易航海",
       sub4_desc: "時代の豊凶に連動する3港の相場を読み、4枠の積荷で利鞘を狙います。商人の信頼を得れば次港の正確な価格差が判明。",
-      sub5_tag: "シャトランジ・古譜残局20問",
+      sub5_tag: "シャトランジ・古譜残局32問",
       sub5_title: "時代古棋とマンスーバト",
       sub5_desc: "時代考証に基づき適合時代のみで発生。古象の2マス跳躍などauthenticな古則で4段階AIや古譜詰棋に挑みます。",
-      sub6_tag: "67件の一次史料考証",
+      sub6_tag: "82件の一次史料考証",
       sub6_title: "典籍考証・史料対照",
       sub6_desc: "一次史料の記述と不確実性を吟味し、通説の誤りを正しながら学識と図鑑を深めます。",
       ledger_eyebrow: "SQLITE3時系列分岐＆ミュージアム図鑑",
@@ -294,10 +294,10 @@
       sub4_tag: "11개 상단 항로 · 변동 시세",
       sub4_title: "지역 교역 항해",
       sub4_desc: "시대 풍흉에 연동되는 3개 거점 시세를 읽고 4칸 화물창으로 차익을 남깁니다. 상인 신뢰가 높으면 다음 항구 시세 차가 공개됩니다.",
-      sub5_tag: "샤트란지 · 고보 잔국 20종",
+      sub5_tag: "샤트란지 · 고보 잔국 32종",
       sub5_title: "시대 고대 장기와 묘수풀이",
       sub5_desc: "고증에 맞지 않는 시대는 철저히 제외. 고상 2칸 도약 등 옛 규칙으로 4단계 AI와 8종의 검증된 고보 묘수에 도전합니다.",
-      sub6_tag: "67건의 1차 사료 고증 문항",
+      sub6_tag: "82건의 1차 사료 고증 문항",
       sub6_title: "전적 고증과 사료 대조",
       sub6_desc: "원전 기록과 불확실성을 대조해 통설의 오류를 바로잡고 학식·기예·박물관 도감을 채워 나갑니다.",
       ledger_eyebrow: "SQLITE3 타임라인 분기 & 박물관 도감",
@@ -374,7 +374,7 @@
       sub4_tag: "11 Handelsrouten · Dynamische Preise",
       sub4_title: "Regionale Handelsfahrten",
       sub4_desc: "Handle mit 4 Frachtplätzen über drei Häfen, deren Preise live auf Ernten und Krisen reagieren. Vertraute Kaufleute verraten exakte Preisspannen.",
-      sub5_tag: "Shatranj · Chaturanga · 20 Mansubat",
+      sub5_tag: "Shatranj · Chaturanga · 32 Mansubat",
       sub5_title: "Historisches Schach & Rätsel",
       sub5_desc: "Streng frei von Anachronismen: Spiele echtes mittelalterliches Schach gegen 4 KI-Stufen samt Rücknahme-Sprüchen und 8 verifizierten Mansubat-Rätseln.",
       sub6_tag: "37+ Primärquellen-Fälle",
@@ -497,7 +497,7 @@
       <li><strong>Rijksmuseum, Amsterdam (PDM-1.0)</strong>: Maritime cartography &amp; ocean voyages (<code>rijks-20024835</code>).</li>
       <li><strong>J. Paul Getty Museum Open Content (CC0-1.0)</strong>: Carolingian &amp; medieval monastic illuminated manuscripts (<code>getty-83-md-73</code>, <code>getty-97-mg-21</code>).</li>
       <li><strong>Smithsonian Open Access (CC0-1.0)</strong>: Classical Japanese court painting (<code>smithsonian-F1908-183</code>).</li>
-      <li><strong>Metropolitan Museum of Art Open Access (CC0-1.0)</strong>: Samanid Arabic Proverb Bowl (<code>met-451333</code>), Eastern Zhou Bronze Bell (<code>met-39762</code>), plus 156 verified Open Access artworks across 8 curated museum batches (114 CC0-1.0 / 42 PDM-1.0), 12 historical portraits (incl. Hildegard of Bingen &amp; Zheng He), and 16 period audio palettes.</li>
+      <li><strong>Metropolitan Museum of Art Open Access (CC0-1.0)</strong>: Samanid Arabic Proverb Bowl (<code>met-451333</code>), Eastern Zhou Bronze Bell (<code>met-39762</code>), plus 180 verified Open Access artworks across 9 curated museum batches (136 CC0-1.0 / 44 PDM-1.0), 12 historical portraits (incl. Hildegard of Bingen &amp; Zheng He), and 16 period audio palettes.</li>
       <li><strong>Staatsbibliothek zu Berlin (PDM-1.0)</strong>: 1029 CE Toledo Planispheric Astrolabe (<code>sbb-sprenger-2050</code>).</li>
       <li><strong>BnF / Wikimedia Commons (PDM-1.0 / PD-Art)</strong>: 1375 Catalan Atlas sheet 6 (<code>commons-42871968</code>),  Papyrus of Ani, Tomb of Nebamun &amp; Ipuki artisans, Mughal/Persian court paintings, and historical depictions (Xuanzang, Confucius, Ibn Sina, Mansa Musa).</li>
     </ul>
