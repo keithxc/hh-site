@@ -4,4 +4,4 @@ Official public promotional website for **《史人》 (HH)**, hosted via GitHub
 
 **https://keithxc.github.io/hh-site/**
 
-> Note: This repository hosts static promotional pages and verified public-domain (`CC0-1.0` / `PDM-1.0` / `PD-Art`) museum showcase thumbnails only. No game source code is stored here.
+> Note: This repository hosts static promotional pages and museum previews verified under `CC0-1.0` or marked `PDM-1.0`. The exhibition credits identify the holding collections and the image sources.
